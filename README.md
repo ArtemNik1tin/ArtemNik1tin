@@ -1,5 +1,5 @@
-## Hi there 👋
-
+<!-- ## Hi there 👋 -->
+[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/ArtemNik1tin/badge.svg)](https://hub.xerj.org/contributors/ArtemNik1tin)
 <!--
 **ArtemNik1tin/ArtemNik1tin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
