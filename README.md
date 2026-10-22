@@ -2,7 +2,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/RMamonts/nfs-mamont">nfs-mamont</a></h3>
-      <p>Development of Network Lock Manager (NLMv4) and Client Callback Mechanism</p>
+      <p>Development of Network Lock Manager (NLMv4) and client callback mechanism</p>
       <a href="https://github.com/RMamonts/nfs-mamont/pulls?q=is%3Apr+state%3Aclosed+author%3AArtemNik1tin">View contributions →</a>
     </td>
     <td width="50%" valign="top">
